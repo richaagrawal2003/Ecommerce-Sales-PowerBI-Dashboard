@@ -4,6 +4,10 @@
 Interactive Power BI Sales Dashboard built using an e-commerce dataset.
 This project demonstrates the complete BI workflow—data preparation in Power Query, a data model, and visual analytics—to support data-driven decision making.
 
+## 📸 Dashboard Preview
+
+![Ecommerce Sales Dashboard](Sales_dashboard_preview.png)
+
 ## ✅ Key Highlights
 - Prepared the raw data in Power Query: promoted headers, set data types, and converted the day-month-year order dates correctly using the English (India) locale
 - KPI cards for Total Amount, Profit, Quantity and AOV, plus one DAX calculated column (AOV = Amount ÷ Quantity)
